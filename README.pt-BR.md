@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/generson-a-silva/rename-plus/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/generson-a-silva/rename-plus?label=vers%C3%A3o&color=2f6fe4"></a>
+  <a href="https://github.com/generson-a-silva/rename-plus/releases"><img alt="Latest version" src="https://img.shields.io/github/downloads/generson-a-silva/rename-plus/total?label=downloads"></a>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-suportado-1a7f37?logo=linux&logoColor=white">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-suportado-1a7f37?logo=windows&logoColor=white">
   <img alt="macOS" src="https://img.shields.io/badge/macOS-planejado-8d96a0?logo=apple&logoColor=white">
